@@ -1,0 +1,26 @@
+{
+  "skills": {
+    "SVG Logo Designer": {
+      "commit": "ca7fbd0e07f824b119030f323da3409bc779f9bc",
+      "computedHash": "e418b0b698948259a10a537a46e81b61ae385dd508889c267c2b3b7acd6680cc",
+      "skillPath": "svg-logo-designer/SKILL.md",
+      "source": "rknall/claude-skills",
+      "sourceType": "github"
+    },
+    "brand-identity": {
+      "commit": "4a0a8b5b7a0f64bf0fc551978a18a591670a5223",
+      "computedHash": "cc7cfba9ec4c23654417fc2faeab118fd32cd6cf10eb325753667794246e0695",
+      "skillPath": "skills/brand-identity/SKILL.md",
+      "source": "arnabbagxd/Brand-building-skills",
+      "sourceType": "github"
+    },
+    "logo-design": {
+      "commit": "9e92d677c1c4b971c13f492d62d81a3de7d27442",
+      "computedHash": "1e43981509936ee4ba378f9cff590f5e547a6ed3d8b9a65ece6a43473b671ed1",
+      "skillPath": "skills/logo-design/SKILL.md",
+      "source": "kaankiziltug/logo-design-skill",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
