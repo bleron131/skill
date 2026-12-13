@@ -2,7 +2,7 @@ from email.message import EmailMessage
 from email.utils import make_msgid
 import re, html
 md=open('email.md',encoding='utf-8').read().split('---',1)[1].strip()
-subject="Logo und Logo-Animation für alma – ein Entwurf zur Eröffnung"
+subject="Logo und Logo-Animation für alma"
 b=lambda s: re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',html.escape(s))
 def para(block):
     out=''; txt=[]; li=[]
